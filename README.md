@@ -16,9 +16,11 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The homepage is a full-screen MuJoCo simulation rendered with Filament. Use WASD or the arrow keys to move, **E** to open a nearby exhibit, and **R** to reset. The camera follows the robot. Drag to orbit or scroll to zoom. Click an exhibit to walk over and open it. On a touchscreen, tap the floor to walk there and pinch to zoom.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open `public/mujoco/portfolio.xml` in MuJoCo to inspect the scene and its actuators. Add `public/resume.pdf` before building to enable the résumé PDF link. Place self-contained, upright GLB exports at `public/rocket.glb` and `public/frc-robot.glb` to replace the illustrative exhibits in the browser.
+
+The Unitree G1 model and meshes are vendored from [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie/tree/98a70c569c4c1b6da467a20012f766ee1f8dc521/unitree_g1) under BSD-3-Clause. The portfolio attaches `public/mujoco/unitree_g1/g1.mjz` to a planar drive base and uses a scripted gait. Extract that archive to open the unmodified `g1.xml` with its meshes. The archive’s `model.xml` is the portfolio adaptation.
 
 ## Learn More
 
